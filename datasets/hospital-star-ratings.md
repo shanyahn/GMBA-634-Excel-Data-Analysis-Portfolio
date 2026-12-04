@@ -38,7 +38,7 @@ Grand Total                                   3.207517372                       
 ```
 
 ## My finding
-After filtering out the hospitals where the rating wasn't available,  tribal ownership has the highest average rating at 4.33 in 2026.
+After filtering out the hospitals where the rating wasn't available, tribal ownership has the highest average rating at 4.33 in 2026.
 
 ## What this data cannot show
 It doesn't show how populated the facilities are to be receiving those ratings.
