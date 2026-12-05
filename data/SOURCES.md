@@ -16,3 +16,10 @@ One card per dataset I used. Copy the block below for each one.
 - License or terms: CC0 (universal public domain), per the cisagov/kev-data GitHub README. The CISA catalog page itself was not readable, so the license was read only on GitHub.
 - Repo rule: LINK ONLY
 - Rows in my file: 1790
+## chicago-food-inspections
+- Publisher: City of Chicago (Chicago Department of Public Health / Illinois Dept of Public Health data portal)
+- Link: https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5
+- Date accessed: 11/22/2026
+- License or terms: The portal metadata lists "See Terms of Use". The terms text was not read, so the terms are unverified.
+- Repo rule: LINK ONLY
+- Rows in my file: 52810
